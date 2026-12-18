@@ -1,4 +1,4 @@
-# Hi 👋, I'm Aman Kumar Gola.
+# Hi 👋, I'm Aman Kumar Gola
 
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0ea5e9,100:7c3aed&text=Aman%20Kumar%20Gola&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Java%20Full%20Stack%20Developer%20•%20Spring%20Boot%20•%20React&descAlignY=60"/>
